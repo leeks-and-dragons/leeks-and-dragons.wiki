@@ -17,7 +17,8 @@ On windows you can find this file here: **C:/Users/<Username>/.leeks-and-dragons
 Open and edit this file with a text editor.\
 This file is saved in [JSON format](https://de.wikipedia.org/wiki/JavaScript_Object_Notation).\
 \
-Example Content:\
+Example Content:
+
 ```json
 {"logo_splash_screen":true,"dev_mode":false,"engine_version":1,"engine_splash_screen":true}
 ```
