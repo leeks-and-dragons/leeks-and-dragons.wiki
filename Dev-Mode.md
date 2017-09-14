@@ -8,7 +8,7 @@ Dev Mode is only for game developers and activated this features:
   - editor
   - full debugging log
 
-## HowTo active Dev Mode
+## How to active Dev Mode
 
 To activate the "**Dev Mode**" you have to find the "**general.pref**" in your <user.home>/.leeks-and-dragons/pref directory.\
 On windows you can find this file here: **C:/Users/<Username>/.leeks-and-dragons/prefs**\
