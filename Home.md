@@ -1,3 +1,9 @@
-Welcome to the leeks-and-dragons wiki!
+# Leeks & Dragons Wiki
 
-[[Dev Mode|Dev-Mode]]
+Website: [leeks-and-dragons.de](http://leeks-and-dragons.de)
+
+## General Wiki (for players & developers)
+
+## Dev Wiki (only for developers)
+
+  - [[Dev Mode|Dev-Mode]]
