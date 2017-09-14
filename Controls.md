@@ -4,24 +4,24 @@
 
 | Aktion | Taste |
 |:------:|:-----:|
-|   Nach links laufen  |  A / Pfeil links  |
-|  Nach rechts laufen  |  D / Pfeil rechts |
-|    Nach oben laufen  |    W / Pfeil oben |
-|    Nach unen laufen  |    S / Pfeil unten |
-|    **Aktionstaste**  |    E / ENTER |
-|    Gebäude betreten  |    E / ENTER |
-|    "Zur Maus laufen"  |    M (ohne STRG!) |
-|    Zum Fullscreen / Fenster Modus wechseln  |    STRG + F |
-|    Screenshot erstellen  |    STRG + C |
-|    Head-Up Display ein- & ausblenden  |    STRG + H |
-|    Sound muten / entmuten  |    STRG + M |
-|    Pausemenü aufrufen  |    ESC |
-|    Kampfsystem: Elemente bändigen  |    1 - 5 |
+|   Move left  |  A / Pfeil links  |
+|  Move right  |  D / Pfeil rechts |
+|    Move up  |    W / Pfeil oben |
+|    Move down  |    S / Pfeil unten |
+|    **Action-Key**  |    E / ENTER |
+|    Enter Building  |    E / ENTER |
+|    "Move to Mouse"  |    M (without STRG!) |
+|    Switch Fullscreen / Window Mode |    STRG + F |
+|    Take screenshot  |    STRG + C |
+|    show / hide Head-Up Display  |    STRG + H |
+|    Sound off / on  |    STRG + M |
+|    Open Pause Menu  |    ESC |
+|    Fightsystem  |    1 - 5 |
 |    Map  |    K |
-|    Inventar ein- & ausblenden  |    I |
-|    Cheat-Eingabe öffnen (**nur im Dev-Mode**)  |    F1 |
-|    Hilfe anzeigen / ausblenden  |    H (ohne STRG!) |
-|    Quests einblenden / ausblenden (falls benötigt)  |    Q (?) |
+|    Show / hide Inventory  |    I |
+|    Open Cheat-Input Field (**only in Dev-Mode**)  |    F1 |
+|    show / hide help  |    H (without STRG!) |
+|    show / hide Quests (falls benötigt)  |    Q (?) |
 
 ## Supported Input Devices
 
