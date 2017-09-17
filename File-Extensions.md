@@ -9,3 +9,4 @@
 |   *.xcf  |  Custom  |  [Gimp Project File](https://www.gimp.org/)  |
 |   *.wav  |  Binary   |  [Waveform Audio File Format](https://en.wikipedia.org/wiki/WAV)  |
 |   *.atlas  |  Custom (Plain Text)   |  [LibGDX TexturePacker Atlas File](https://libgdx.badlogicgames.com/tools.html)  |
+|   *.json  |  JSON   |  [JSON File Format](https://en.wikipedia.org/wiki/JSON)  |
