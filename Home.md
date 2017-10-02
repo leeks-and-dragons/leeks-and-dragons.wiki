@@ -14,3 +14,4 @@ Website: [leeks-and-dragons.de](http://leeks-and-dragons.de)
 ## Technical Game Design Document (TGD)
 
   - [[Stakeholder Analyze | Stakeholders]]
+  - [[Non-Functional Requirements | Non-Funktional-Requirements]]
