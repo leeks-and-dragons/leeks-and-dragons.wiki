@@ -10,3 +10,7 @@ Website: [leeks-and-dragons.de](http://leeks-and-dragons.de)
 
   - [[Dev Mode|Dev-Mode]]
   - [[File Extensions|File-Extensions]]
+
+## Technical Game Design Document (TGD)
+
+  - [[Stakeholder Analyze | Stakeholders]]
